@@ -43,41 +43,20 @@
       ]
     },
     {
-      "id": "media.24thframe.facebook-events",
-      "name": "Facebook Events (Stealth Browser)",
-      "description": "Scrapes Facebook /events using a stealth automated browser and session cookies.",
-      "author": "PhotoScout",
-      "homepage": "https://github.com/kapsikkum/photoscout-plugin-facebook",
+      "id": "events.24thframe.smsp-calendar",
+      "name": "Sydney Motorsport Park Calendar",
+      "description": "Track days, ride days, drift nights, race meetings and club events from the Sydney Motorsport Park calendar.",
+      "author": "24th Frame",
+      "homepage": "https://github.com/kapsikkum/photoscout-plugin-smsp-calendar",
       "category": "events",
-      "latest": "1.0.3",
+      "latest": "1.0.0",
       "versions": [
         {
           "version": "1.0.0",
-          "zip": "https://github.com/kapsikkum/photoscout-plugin-facebook/releases/download/v1.0.0/media.24thframe.facebook-events-1.0.0.zip",
-          "sha256": "3d10c193663ccebe4b4dee008b2183194cc61206c49138bcfa73ab7760170813",
+          "zip": "https://github.com/kapsikkum/photoscout-plugin-smsp-calendar/releases/download/v1.0.0/events.24thframe.smsp-calendar-1.0.0.zip",
+          "sha256": "6ae12b2e79e0f688a209a7373923b14e954a8773dbd76be1b9e92699cf892fd7",
           "minCore": "^1.3",
-          "size": 10260
-        },
-        {
-          "version": "1.0.1",
-          "zip": "https://github.com/kapsikkum/photoscout-plugin-facebook/releases/download/v1.0.1/media.24thframe.facebook-events-1.0.1.zip",
-          "sha256": "8e0b58ba801ce4cbb1f0aca00f82c09db27a5aeadc3303d3b88b7925fd574137",
-          "minCore": "^1.3",
-          "size": 12088
-        },
-        {
-          "version": "1.0.2",
-          "zip": "https://github.com/kapsikkum/photoscout-plugin-facebook/releases/download/v1.0.2/media.24thframe.facebook-events-1.0.2.zip",
-          "sha256": "f10529ee3041ac2cb61f14660ae0bdef74996140395ff466adac294dcf6c8e0b",
-          "minCore": "^1.3",
-          "size": 12105
-        },
-        {
-          "version": "1.0.3",
-          "zip": "https://github.com/kapsikkum/photoscout-plugin-facebook/releases/download/v1.0.3/media.24thframe.facebook-events-1.0.3.zip",
-          "sha256": "29ee3a715734a184167dc15072546f863b4ebb2881bb148caf3d7c8474890856",
-          "minCore": "^1.3",
-          "size": 12479
+          "size": 7238
         }
       ]
     }
