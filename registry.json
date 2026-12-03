@@ -49,7 +49,7 @@
       "author": "24th Frame",
       "homepage": "https://github.com/kapsikkum/photoscout-plugin-smsp-calendar",
       "category": "events",
-      "latest": "1.1.0",
+      "latest": "1.1.1",
       "versions": [
         {
           "version": "1.0.0",
@@ -64,6 +64,13 @@
           "sha256": "1e6146b24df403449ef571ce2bedc4e750097250272d5502651b63712637194f",
           "minCore": "^1.3",
           "size": 3305
+        },
+        {
+          "version": "1.1.1",
+          "zip": "https://github.com/kapsikkum/photoscout-plugin-smsp-calendar/releases/download/v1.1.1/events.24thframe.smsp-calendar-1.1.1.zip",
+          "sha256": "669bb2b8aa3444db2df5504f11ad2cbca09eeec4bb8cd49e8fecc29d27f7b190",
+          "minCore": "^1.3",
+          "size": 3420
         }
       ]
     }
